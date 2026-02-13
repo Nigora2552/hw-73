@@ -11,8 +11,7 @@ app.use((req, res) =>{
 })
 
 
-//npm i --save-dev nodemon
 
 app.listen(port, () => {
-    console.log('Server started on port:' + `http://localhost:${port}/Hello`);
+    console.log('Server started on port:' + `http://localhost:${port}`);
 })
